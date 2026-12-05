@@ -17,12 +17,12 @@ public class OpenApiConfig {
     public OpenAPI orderServiceOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("Food Ordering System — Order Service API")
+                        .title("YumRelay — Order Service API")
                         .description("REST API of the Order Service, the SAGA orchestrator of an event-driven, " +
                                 "DDD / hexagonal food-ordering platform. Create orders and track their status " +
                                 "through the PENDING → PAID → APPROVED / CANCELLED lifecycle.")
                         .version("v1")
-                        .contact(new Contact().name("Food Ordering System"))
+                        .contact(new Contact().name("YumRelay"))
                         .license(new License().name("Apache 2.0")))
                 .servers(List.of(
                         new Server().url("http://localhost:8181").description("Local container")));
