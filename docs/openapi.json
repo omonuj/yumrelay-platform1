@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.1",
   "info": {
-    "title": "Food Ordering System — Order Service API",
+    "title": "YumRelay — Order Service API",
     "description": "REST API of the Order Service, the SAGA orchestrator of an event-driven, DDD / hexagonal food-ordering platform. Create orders and track their status through the PENDING → PAID → APPROVED / CANCELLED lifecycle. Payment, Restaurant and Customer services communicate over Kafka and expose no public REST endpoints.",
-    "contact": { "name": "Food Ordering System" },
+    "contact": { "name": "YumRelay" },
     "license": { "name": "Apache 2.0" },
     "version": "v1"
   },

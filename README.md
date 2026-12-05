@@ -1,6 +1,6 @@
-# 🍽️ Food Ordering System — Microservices Architecture
+# YumRelay — Food Ordering Platform
 
-A Food Ordering System built with Microservices, Domain-Driven Design (DDD), Hexagonal Architecture, the SAGA and Outbox patterns, and Kafka for asynchronous, event-driven communication.
+YumRelay is an event-driven food ordering platform built with microservices, Domain-Driven Design (DDD), Hexagonal Architecture, the SAGA and Outbox patterns, and Kafka.
 
 This project demonstrates how to design a scalable, fault-tolerant, event-driven distributed system similar to platforms like Uber Eats or DoorDash.
 
@@ -56,7 +56,7 @@ Kafka carries all service-to-service communication. Message payloads are seriali
 ## 🏗️ Module Layout
 
 ```
-food-ordering-system
+yumrelay-platform
 ├── common
 │   ├── common-domain           # shared value objects (Money, ids, statuses)
 │   ├── common-application       # shared REST error handling
